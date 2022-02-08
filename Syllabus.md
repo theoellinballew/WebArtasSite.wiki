@@ -7,9 +7,10 @@
 ### INSTRUCTOR
 Theo Ellin Ballew (they/she)<br>
 Email: tb2770@nyu.edu<br>
-Personal website: https://theo.land/<br>
 Office hours: by appointment<br>
-Zoom: https://nyu.zoom.us/j/97370712470
+[Theo's website](https://theo.land/)<br>
+[Zoom](https://nyu.zoom.us/j/97370712470)<br>
+[Spreadsheet](https://docs.google.com/spreadsheets/d/1zqUOOFKyqOw2zCBlKbdsr2bzHG0mLzpwe70h5Y3gcbw/edit#gid=0) 
 
 ### COURSE DESCRIPTION
 WEB ART AS SITE teaches the history and practice of art/literature made for and inseparable from the web. While exploring the young canon of web art, we also consider influences from a broader tradition of site-building or site-altering art practices, including installation, architecture, performance, AR/VR, and video games. Supplementary readings consider the materiality of the internet and the way the internet reflects and inflects our society. Throughout, we focus on artists and writers whose bodies have not historically owned or controlled physical sites in the US. Because web art is inherently interdisciplinary, students are encouraged to deploy language, music, video, painting, and/or any other media, as experts or novices. 
@@ -49,15 +50,15 @@ NOTE: Click on the date for more details.
 JAN 24<br>
 [Introductions]
 
-JAN 31<br>
+[JAN 31](https://github.com/theoellinballew/WebArtasSite/wiki/Assignments-for-Jan-31)<br>
 Mini-project: Tutorial 1 site [turn in via presentation on your PC in class]<br>
 Reading: [Early web art] “Mouchette” by Martine Neddam (1996); “My Boyfriend Came Back from the War” by Olia Lialina (1996); “Superbad” by Ben Benjamin (1997); “Lexia to Perplexia” by Talan Memmott (2000); “Shop Mandiberg” by Micheal Mandiberg (2001)
 
-FEB 7 <br>
+[FEB 7](https://github.com/theoellinballew/WebArtasSite/wiki/Assignments-for-Feb-7) <br>
 Mini-project: Github/hosting tutorial <br>
 Reading: [Growing up online] Introduction to Legacy Russell's Glitch Feminism
 
-FEB 14 	<br>
+[FEB 14](https://github.com/theoellinballew/WebArtasSite/wiki/Assignments-for-Feb-14)	<br>
 Mini-project: Tutorial 2 site <br>
 Reading: [Later web art] “Domestic Tension” by Wafaa Bilal (2007); “GeoGoo” by JODI (2008); “Art Thoughtz” by Jayson Musson (2010-2012); “The Readers Project” by John Cayley and Daniel C. Howe (2013); “Genecoin” by Chris Novello (cerca 2016); “Seed” by Joanna Walsh (2017) 
 
