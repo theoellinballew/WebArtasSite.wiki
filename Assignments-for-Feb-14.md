@@ -1,0 +1,5 @@
+Active: Complete [Tutorial 2](https://theo.land/tutorial/two.html), building on the site you made with Tutorial 1. Use GitHub Pages to make a url for your new site, and post that url onto our spreadsheet. (Remember, on our spreadsheet: your name must appear, urls to all your projects -- two so far -- must appear, and all urls must be somehow connected to your name.) 
+
+Passive: [Later web art] "[Vote Auction](https://vote-auction.net/)" by Ubermorgen (2000-2006); "[Domestic Tension](https://wafaabilal.com/domestic-tension/)" by Wafaa Bilal (2007); "[GeoGoo](https://geogoo.net/)" by JODI (2008); “[Art Thoughtz](https://anthology.rhizome.org/art-thoughtz)” by Jayson Musson (2010-2012); "[RMB City](https://anthology.rhizome.org/rmb-city)" by Cao Fei (2008-2011); “[The Readers Project](https://thereadersproject.org/)” by John Cayley and Daniel C. Howe (2013)
+
+As before, don't feel pressured to see everything there is to see in these works! 
