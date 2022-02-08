@@ -1,3 +1,5 @@
 Active: Complete [Tutorial 1](https://theo.land/tutorial/one.html). No need to turn this in -- you'll be presenting it in class, and next week you'll upload it as a GitHub link (which you'll put into your special area of the [spreadsheet](https://docs.google.com/spreadsheets/d/1zqUOOFKyqOw2zCBlKbdsr2bzHG0mLzpwe70h5Y3gcbw/edit#gid=0)). 
 
 Passive: Read/view the following early works of web art: “[Mouchette](https://mouchette.org/)” by Martine Neddam (1996); “[My Boyfriend Came Back from the War](https://www.teleportacia.org/war/)” by Olia Lialina (1996); “[Superbad](https://superbad.com/)” by Ben Benjamin (1997);  and “[Shop Mandiberg](https://www.mandiberg.com/shop-mandiberg/)” by Micheal Mandiberg (2001).
+
+You can spend an infinite about of time on web art -- never feel the need to spend more than an hour or two per week on our passive assignments. 
