@@ -65,8 +65,8 @@ Reading: [Later web art] “Domestic Tension” by Wafaa Bilal (2007); “GeoGoo
 FEB 21 - NO CLASS (PRESIDENTS’ DAY)
 
 FEB 28<br>
-Mini-project: Tutorial 3 site<br>
-Reading: [Disrupting the internet] “Digital Resistance and Monkey-Wrenching” video and text by Grayson Earle + “Afro Cyber Resistance” video by Tabita Rezaire
+Mini-project: [Tutorial 3](https://theo.land/tutorial/three.html) site<br>
+Reading: [Disrupting the internet] “[Digital Resistance and Monkey-Wrenching](https://pioneerworks.org/broadcast/grayson-earle-digital-disruption/)” video and text by Grayson Earle + “[Afro Cyber Resistance](https://vimeo.com/114353901)” video by Tabita Rezaire
 
 MAR 7<br>
 Mini-project: Web Intervention + HTML documentation <br>
