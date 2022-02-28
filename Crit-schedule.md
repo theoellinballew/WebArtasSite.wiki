@@ -10,7 +10,6 @@ Wenxiao
 
 Mar 7 - Web intervention<br>
 ShanShan<br>
-Kristina<br>
 Yeseul
 
 Mar 21 - Peer’s site alteration<br>
@@ -20,4 +19,5 @@ Chengbo
 
 Mar 28 - Physical site translation<br>
 Nako<br>
+Kristina<br>
 Keer
