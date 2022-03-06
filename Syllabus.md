@@ -69,7 +69,7 @@ Mini-project: [Tutorial 3](https://theo.land/tutorial/three.html) site<br>
 Reading: [Disrupting the internet] “[Digital Resistance and Monkey-Wrenching](https://pioneerworks.org/broadcast/grayson-earle-digital-disruption/)” video and text by Grayson Earle + “[Afro Cyber Resistance](https://vimeo.com/114353901)” video by Tabita Rezaire
 
 MAR 7<br>
-Mini-project: Web Intervention <br>
+Mini-project: [Web Intervention](https://github.com/theoellinballew/WebArtasSite/wiki/Web-Interventions) <br>
 Reading: [Web art today] “[Words of Guerrero](https://oral.pub/WordsofGuerrero/)” by Pablo Somonte Ruano (2018); "[The Poem that Crossed the Atlantic](http://winnipeg.mariamencia.com/poem/)" by María Mencía (2019); “[ThingThingThing](https://www.zzyw.org/thingthingthing/)” by zzyw (2019); “[i have too much to hide](https://www.canopycanopycanopy.com/contents/i-have-too-much-to-hide)” by Benjamin Krusling (2021)<br>
 
 
