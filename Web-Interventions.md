@@ -1,0 +1,5 @@
+Present a) some work you've done toward a web intervention and b) (if you do not consider your web intervention to be complete) a plan for how you would further develop your web intervention. 
+
+Your goal is to intervene in (or "resist" or "disrupt") the preexisting internet, via any website that enables you to add content to it (social media is just the start! there are so many different ways to add content to the internet, including comments on articles, product reviews, posting things to sell, etc.) Think of this project as a form of web-based activism; start by asking what changes you would like to see in our world/online, and then make something that begins to enact those changes. For examples, please refer to the Grayson Earle and Tabita Rezaire videos.
+
+NOTE: You must have done SOME actual intervening websites; please do not simply come with a plan of what you will do.
