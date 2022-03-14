@@ -72,10 +72,9 @@ MAR 7<br>
 Mini-project: [Web Intervention](https://github.com/theoellinballew/WebArtasSite/wiki/Web-Interventions) <br>
 Reading: [Web art today] “[Words of Guerrero](https://oral.pub/WordsofGuerrero/)” by Pablo Somonte Ruano (2018); "[The Poem that Crossed the Atlantic](http://winnipeg.mariamencia.com/poem/)" by María Mencía (2019); “[ThingThingThing](https://www.zzyw.org/thingthingthing/)” by zzyw (2019); “[i have too much to hide](https://www.canopycanopycanopy.com/contents/i-have-too-much-to-hide)” by Benjamin Krusling (2021)<br>
 
-
 MAR 14 - NO CLASS (SPRING BREAK) 
 
-Mar 21<br>
+[Mar 21](https://github.com/theoellinballew/WebArtasSite/wiki/Assignments-for-Mar-21)<br>
 Mini-project: Site alteration<br>
 Reading: [Art as site] Bring in three artworks that occupy physical sites (architecture, theater, installation, etc.) and are important to you
 
