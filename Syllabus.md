@@ -78,7 +78,7 @@ MAR 14 - NO CLASS (SPRING BREAK)
 Mini-project: Site alteration<br>
 Reading: [Art as site] Bring in three artworks that occupy physical sites (architecture, theater, installation, etc.) and are important to you
 
-MAR 28 <br>
+[MAR 28](https://github.com/theoellinballew/WebArtasSite/wiki/Assignments-for-Mar-28) <br>
 Mini-project: Translate your physical site into a website<br>
 Reading: [Games vs. web art] Online video game of your choice and “On navigating the tension between physical and digital realms” interview with Rindon Johnson; “High Treason” by Juan Caloca
 
