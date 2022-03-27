@@ -82,7 +82,7 @@ Reading: [Art as site] Bring in three artworks that occupy physical sites (archi
 Mini-project: Translate your physical site into a website<br>
 Reading: [Games vs. web art] Online video game of your choice and “On navigating the tension between physical and digital realms” interview with Rindon Johnson; “High Treason” by Juan Caloca
 
-APR 4<br>
+[APR 4](https://github.com/theoellinballew/WebArtasSite/wiki/Assignments-for-Apr-4)<br>
 Final Prep: First thoughts <br>
 Reading: [Individual explorations of web art] Look through the list of web art sources, and find 2-3 works that inspire you 
 
