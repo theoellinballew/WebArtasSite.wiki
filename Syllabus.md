@@ -86,13 +86,13 @@ Reading: [Games vs. web art] Online video game of your choice and “On navigati
 Final Prep: First thoughts <br>
 Reading: [Individual explorations of web art] Look through the list of web art sources, and find 2-3 works that inspire you 
 
-APR 11<br>
+[APR 11](https://github.com/theoellinballew/WebArtasSite/wiki/Assignments-for-Apr-11)<br>
 Final Prep: Autodidact <br>
 Reading: [Users being used] pp. 114-119 "Orienting Orientalism, or How to Map Cyberspace" by Wendy Hui Kyong Chun
 
 APR 18  <br>
 Final prep: Key questions<br>
-Reading: [Running the Internet] Introduction to The Prehistory of the Cloud by Tung-Hui Hu and The Weeds’ “Facebook’s shadow court” podcast with Kate Klonick
+Reading: [Running the Internet] Introduction to The Prehistory of the Cloud by Tung-Hui Hu
 
 APR 25 <br>
 Final prep: Class portfolio<br>
