@@ -90,7 +90,7 @@ Reading: [Individual explorations of web art] Look through the list of web art s
 Final Prep: Autodidact <br>
 Reading: [Users being used] pp. 114-119 "Orienting Orientalism, or How to Map Cyberspace" by Wendy Hui Kyong Chun
 
-APR 18  <br>
+[APR 18](https://github.com/theoellinballew/WebArtasSite/wiki/Assignments-for-Apr-18)  <br>
 Final prep: Key questions<br>
 Reading: [Running the Internet] Introduction to The Prehistory of the Cloud by Tung-Hui Hu
 
