@@ -1,3 +1,27 @@
+FINAL CRITS
+
+2nd
+Henry
+Tash
+Keer
+Cynthia
+Wenxiao
+Shanshan
+Duncan
+
+9th
+Shuchen
+Chengbo
+Ruoxiao
+Yeseul
+Tony
+Nako
+Kristina
+
+
+
+
+
 Feb 14 - Tutorial 2 site <br>
 Tash<br>
 Tony<br>
