@@ -94,8 +94,8 @@ Reading: [Users being used] pp. 114-119 "Orienting Orientalism, or How to Map Cy
 Final prep: Key questions<br>
 Reading: [Running the Internet] Introduction to The Prehistory of the Cloud by Tung-Hui Hu
 
-APR 25 <br>
-Final prep: Class portfolio<br>
+[APR 25](https://github.com/theoellinballew/WebArtasSite/wiki/Assignments-for-Apr-25) <br>
+Final prep: Progress on final<br>
 Reading: [Decentralized] Bring in an article about the internet and/or being creative online that’s important to you
 
 MAY 2 [Final critique part I]
