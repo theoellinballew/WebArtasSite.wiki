@@ -1,6 +1,6 @@
 FINAL CRITS
 
-2nd
+May 2nd:
 Henry
 Tash
 Keer
@@ -9,7 +9,7 @@ Wenxiao
 Shanshan
 Duncan
 
-9th
+May 9th:
 Shuchen
 Chengbo
 Ruoxiao
