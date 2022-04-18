@@ -98,9 +98,9 @@ Reading: [Running the Internet] Introduction to The Prehistory of the Cloud by T
 Final prep: Progress on final<br>
 Reading: [Decentralized] Bring in an article about the internet and/or being creative online that’s important to you
 
-MAY 2 [Final critique part I]
+[MAY 2 Final critique part I
 
-MAY 9 [Final critique part II]
+MAY 9 Final critique part II](https://github.com/theoellinballew/WebArtasSite/wiki/Expectations-for-final-critiques)
 
 ### LAND ACKNOWLEDGEMENT
 We acknowledge that the land on which we gather (or on which our institution is built and has amassed power) is the rightful territory of the Lenape people. If we are not indigenous, we are accountable to the Lenape people as beneficiaries of the violence that makes it possible for us to be here. 
